@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中国冰雪文化 - 首页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f5f9ff;
+            color: #333;
+            line-height: 1.7;
+        }
+        header {
+            background: linear-gradient(to right, #165DFF, #4080FF);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #165DFF;
+            font-weight: bold;
+        }
+        /* 轮播外层容器 */
+        .banner {
+          width: 100%;
+          height: 300px;
+          overflow: hidden;
+        }
+        
+        .slides {
+          position: relative;
+          width: 100%;
+          height: 100%;
+        }
+        
+        .slides img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          position: absolute;
+          opacity: 0;
+          transition: opacity 1s;
+        }
+        
+        .slides img.active {
+          opacity: 1;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .intro {
+            font-size: 18px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .card-box {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .card {
+            width: 300px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .card-text {
+            padding: 15px;
+        }
+        .card h3 {
+            margin-bottom: 10px;
+            color: #165DFF;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 15px;
+            background: #165DFF;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>中国冰雪文化</h1>
+        <p>自然 · 生活 · 审美 · 传承</p>
+    </header>
+    <nav>
+        <a href="index.html">首页</a>
+        <a href="list.html">文化分类</a>
+		<a href="detail.html">详细内容</a>
+    </nav>
+    <!-- 轮播图 -->
+    <div class="banner">
+      <div class="slides">
+        <div class="slide"><img src="img/东北：厚重民俗与极寒体验.jpg" alt="冰雪1"></div>
+        <div class="slide"><img src="img/实用生存技艺.jpg" alt="冰雪2"></div>
+        <div class="slide"><img src="img/从“小众”到“大众”.png" alt="冰雪3"></div>
+      </div>
+     
+    </div>
+    <div class="container">
+        <div class="intro">
+            中国冰雪文化不仅仅是寒冷天气的产物，更是自然环境、生产生活方式与审美情趣深度融合的结晶。<br>
+            呈现出“南北方差异显著、传统与现代共生”的独特格局。
+        </div>
+        <div class="card-box">
+            <div class="card">
+                <div class="card-text">
+					<img src="img/华北：皇家礼仪与竞技传承.jpg" alt="">
+                    <h3>地域分布与特色</h3>
+                    <p>东北、华北、西北三大冰雪文化板块，各具风情。</p>
+                    <a href="detail.html#area" class="btn">查看详情</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-text">
+					<img src="img/饮食与康养.jpg" alt="">
+                    <h3>核心表现形式</h3>
+                    <p>技艺、艺术、饮食康养构成完整冰雪文化体系。</p>
+                    <a href="detail.html#form" class="btn">查看详情</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-text">
+					<img src="img/产业经济升级.png" alt="">
+                    <h3>现代转型与影响</h3>
+                    <p>冰雪文化走向大众、升级产业、面向世界。</p>
+                    <a href="detail.html#modern" class="btn">查看详情</a>
+                </div>
+            </div>
+        </div>
+    </div>
+	&copy;郭稳章，左鹏
+	<script>
+	let slides = document.querySelectorAll('.slides img');
+	let i = 0;
+	setInterval(() => {
+	  slides[i].classList.remove('active');
+	  i = (i + 1) % slides.length;
+	  slides[i].classList.add('active');
+	}, 3000);
+	</script>
+</body>
+</html>

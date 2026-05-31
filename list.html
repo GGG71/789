@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文化分类 - 中国冰雪文化</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f5f9ff;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(to right, #165DFF, #4080FF);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #165DFF;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #165DFF;
+            border-left: 5px solid #165DFF;
+            padding-left: 10px;
+        }
+        .item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .item h3 {
+            color: #165DFF;
+            margin-bottom: 8px;
+        }
+        .item p {
+            line-height: 1.7;
+        }
+        .item a {
+            color: #165DFF;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+		img {
+		  width: 250px;          /* 图片宽度 */
+		  height: 450px;         /* 图片高度 */
+		  border-radius: 5px;   /* 圆角 */
+		  margin-right: 10px;  /* 与文字间距 */
+		  vertical-align: middle; /* 垂直居中 */
+		    
+		}
+		#z {
+		    display: flex;
+		    flex-wrap: wrap;
+		    gap: 20px;
+		    justify-content: center;
+		}
+		.item {
+		    width: 300px;
+			height: 600px;
+		    background: white;
+		    border-radius: 10px;
+		    overflow: hidden;
+		    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+		}
+		ul {
+		  list-style: none;
+		  padding: 0;
+		  margin: 0;
+		}
+		
+		/* 一级菜单 */
+		ul > li {
+		  margin-bottom: 10px;
+		  font-weight: bold;
+		  font-size: 16px;
+		  color: #165DFF;
+		  text-decoration: none;
+		}
+		
+		/* 一级链接 */
+		ul > li > a {
+		  color: #165DFF;
+		  text-decoration: none;
+		}
+		
+		/* 二级菜单 */
+		li ul {
+		  padding-left: 16px;
+		  margin: 6px 0 10px;
+		  font-size: 14px;
+		  font-weight: normal;
+		}
+		
+		li ul li {
+		  margin-bottom: 4px;
+		}
+		
+		li ul li a {
+		  color: #333;
+		  text-decoration: none;
+		}
+		
+		/* 鼠标悬浮效果 */
+		a:hover {
+		  color: #0040cc;
+		  transition: 0.2s;
+		}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>中国冰雪文化</h1>
+        <p>文化分类列表</p>
+    </header>
+    <nav>
+        <a href="index.html">首页</a>
+        <a href="list.html">文化分类</a>
+        <a href="detail.html">详细内容</a>
+    </nav>
+    <div class="container">
+		<div class="title">冰雪文化分类列表</div>
+		<div id="z">
+			<div class="item">
+            <h3>
+				<img src="img/西北：丝路风情与高山滑雪.webp" alt="">
+				<a href="detail.html#area">一、地域分布与特色</a></h3>
+            <ul>
+                <li><a href="detail.html#id1">东北：厚重民俗与极寒体验</a></li>
+                <li><a href="detail.html#id2">华北：皇家礼仪与竞技传承</a></li>
+            	<li><a href="detail.html#id3">西北：丝路风情与高山滑雪</a></li>
+            </ul>
+        </div>
+        <div class="item">
+            <h3>
+				<img src="img/节庆与艺术.jpg" alt="">
+				<a href="detail.html#form">二、核心表现形式</a></h3>
+            <ul>
+                <li><a href="detail.html#id4">实用生存技艺</a></li>
+                <li><a href="detail.html#id5">节庆与艺术</a></li>
+            	<li><a href="detail.html#id6">饮食与康养</a></li>
+            </ul>
+        </div>
+        <div class="item">
+            <h3>
+				<img src="img/文化自信输出.jpg" alt="">
+				<a href="detail.html#modern">三、现代转型与影响</a></h3>
+            <ul>
+                <li><a href="detail.html#id7">从“小众”到“大众”</a></li>
+                <li><a href="detail.html#id8">产业经济升级</a></li>
+            	<li><a href="detail.html#id9">文化自信输出</a></li>
+            </ul>
+        </div>
+    </div>
+		</div>
+        &copy;郭稳章，左鹏
+        
+
+</body>
+</html>

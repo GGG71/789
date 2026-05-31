@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>详细内容 - 中国冰雪文化</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background: #f5f9ff;
+            color: #333;
+            line-height: 1.8;
+        }
+        header {
+            background: linear-gradient(to right, #165DFF, #4080FF);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #165DFF;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+        h2 {
+            color: #165DFF;
+            margin: 30px 0 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #eee;
+        }
+        h2:first-child {
+            margin-top: 0;
+        }
+        p {
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        strong {
+            color: #165DFF;
+        }
+        footer {
+            background: #165DFF;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+		img{
+			width: 690px;
+			height: 450px;
+			}
+		/* 左上方固定目录 */
+		#a {
+		  position: fixed;    /* 固定定位，永远在左上方 */
+		  top: 100px;         /* 距离顶部距离 */
+		  left: 30px;         /* 距离左侧距离 */
+		  z-index: 99;        /* 保证在最上层 */
+		  
+		  /* 样式 */
+		  width: 240px;
+		  background: #ffffff;
+		  border-radius: 10px;
+		  
+		  padding: 20px;
+		}
+		
+		/* 清除列表默认样式 */
+		#a ul {
+		  list-style: none;
+		  padding: 0;
+		  margin: 0;
+		}
+		
+		/* 一级菜单 */
+		#a > ul > li {
+		  margin-bottom: 10px;
+		  font-weight: bold;
+		  font-size: 16px;
+		  color: #165DFF;
+		  text-decoration: none;
+		}
+		
+		/* 一级链接 */
+		#a > ul > li > a {
+		  color: #165DFF;
+		  text-decoration: none;
+		}
+		
+		/* 二级菜单 */
+		#a li ul {
+		  padding-left: 16px;
+		  margin: 6px 0 10px;
+		  font-size: 14px;
+		  font-weight: normal;
+		}
+		
+		#a li ul li {
+		  margin-bottom: 4px;
+		}
+		
+		#a li ul li a {
+		  color: #333;
+		  text-decoration: none;
+		}
+		
+		/* 鼠标悬浮效果 */
+		#a a:hover {
+		  color: #0040cc;
+		  transition: 0.2s;
+		}
+		
+    </style>
+</head>
+<body>
+    <header>
+        <h1>中国冰雪文化</h1>
+        <p>详细内容介绍</p>
+    </header>
+    <nav>
+        <a href="index.html">首页</a>
+        <a href="list.html">文化分类</a>
+        <a href="detail.html">详细内容</a>
+    </nav>
+	<div id="a">
+		<ul class="1">
+		        <li id="1">
+		            <a href="#area">地域分布与特色</a>
+		            <ul>
+		                <li><a href="#id1">东北：厚重民俗与极寒体验</a></li>
+		                <li><a href="#id2">华北：皇家礼仪与竞技传承</a></li>
+						<li><a href="#id3">西北：丝路风情与高山滑雪</a></li>
+		            </ul>
+		        </li>
+		        <li id="2">
+		            <a href="#form">核心表现形式</a>
+		            <ul>
+		                <li><a href="#id4">实用生存技艺</a></li>
+		                <li><a href="#id5">节庆与艺术</a></li>
+						<li><a href="#id6">饮食与康养</a></li>
+		            </ul>
+		        </li>
+		        <li id="3">
+		            <a href="#modern">现代转型与影响</a>
+		            <ul>
+		                <li><a href="#id7">从“小众”到“大众”</a></li>
+		                <li><a href="#id8">产业经济升级</a></li>
+						<li><a href="#id9">文化自信输出</a></li>
+		            </ul>
+		        </li>
+		    </ul>
+	</div>
+    <div class="container">
+        <h2 id="area">一、地域分布与特色</h2>
+        <p><strong>东北：厚重民俗与极寒体验</strong><br>
+		<dl id="id1">
+		    <dt><img src="img/东北：厚重民俗与极寒体验.jpg" alt=""></dt>
+		    <dd>这里是冰雪文化的核心区。黑龙江拥有鄂伦春族的狩猎滑雪和查干湖冬捕，保留了最原始的渔猎文明；吉林则以雾凇奇观和长白山粉雪著称，将自然景观与满族剪纸等非遗结合。</dd>
+		</dl></p>
+        <p><strong>华北：皇家礼仪与竞技传承</strong><br>
+		<dl id="id2">
+		<dt><img src="img/华北：皇家礼仪与竞技传承.jpg" alt=""></dt>
+		    <dd>以北京和河北崇礼为代表。历史上清代冰嬉不仅是娱乐，更被定为国俗，具有练兵性质；现代则依托冬奥遗产，转型为全球顶级的冰雪竞技与旅游目的地。</dd>
+		</dl></p>
+        <p><strong>西北：丝路风情与高山滑雪</strong><br>
+		<dl id="id3">
+		    <dt><img src="img/西北：丝路风情与高山滑雪.webp" alt=""></dt>
+		    <dd>新疆阿勒泰地区拥有“人类滑雪起源地”的古老毛皮滑雪板文化；内蒙古则展现了蒙古族在冰雪中的游牧迁徙智慧，强调人与马的协作。</dd>
+		</dl>
+        </p>
+		<br>
+        <h2 id="form">二、核心表现形式</h2>
+        <p><strong>实用生存技艺</strong><br>
+		<dl id="id4">
+		    <dt><img src="img/实用生存技艺.jpg" alt=""></dt>
+		    <dd>源于生存需求，如赫哲族的鱼皮衣、鄂温克族的驯鹿雪橇以及东北的火炕建筑。这些技艺体现了对严寒环境的极致适应力。</dd>
+		</dl>
+        </p>
+        <p><strong>节庆与艺术</strong><br>
+		<dl id="id5">
+		    <dt><img src="img/节庆与艺术.jpg" alt=""></dt>
+		    <dd>从传统的冰灯、窗花到现代的哈尔滨冰雪大世界。中国冰雪艺术擅长宏大叙事与精细雕刻，常融入生肖、神话等传统文化符号。</dd>
+		</dl>
+        </p>
+        <p><strong>饮食与康养</strong><br>
+		<dl id="id6">
+		    <dt><img src="img/饮食与康养.jpg" alt=""></dt>
+		    <dd>形成了独特的“冰雪饮食谱系”，如冻梨、冻柿子和东北铁锅炖。同时，冷资源被用于温泉疗养和森林浴，发展出寒地养生文化。</dd>
+		</dl>
+        </p>
+		<br>
+        <h2 id="modern">三、现代转型与影响</h2>
+        <p><strong>从“小众”到“大众”</strong><br>
+		<dl id="id7">
+		    <dt><img src="img/从“小众”到“大众”.png" alt=""></dt>
+		    <dd>过去局限于北方的冰雪运动，现在通过室内滑雪场和仿真冰技术，已向南方城市广泛渗透，实现了“北冰南展西扩东进”。</dd>
+		</dl>
+        </p>
+        <p><strong>产业经济升级</strong><br>
+		<dl id="id8">
+		    <dt><img src="img/产业经济升级.png" alt=""></dt>
+		    <dd>冰雪文化带动了装备制造、冰雪旅游和教育培训全产业链发展。冰雪装备国产化进程加快，降低了公众参与门槛。</dd>
+		</dl>
+        </p>
+        <p><strong>文化自信输出</strong><br>
+		<dl id="id9">
+		    <dt><img src="img/文化自信输出.jpg" alt=""></dt>
+		    <dd>借助冬奥会契机，中国传统冰雪元素（如二十四节气倒计时）走向世界，提升了国际话语权，使冰雪文化成为讲好中国故事的新载体。</dd>
+		</dl>
+        </p>
+    </div>
+    &copy;郭稳章，左鹏
+</body>
+</html>
